@@ -150,17 +150,20 @@ article {
   }
 
 
-.back, li, .btn, .colorify {
-    font-family: 'Courier New', monospace;
-    font-size: 1.1em;
-    font-weight: bold;
-    text-align: center;
-    color: rgb(252, 252, 252);
-    /* background-color: #000000;   */
-    padding: 0%;
-
+.back,
+li,
+.btn,
+.colorify {
+  font-family: 'Courier New', monospace;
+  font-size: 1.1em;
+  color: rgb(254, 254, 254);
+  font-weight: bold;
+  text-align: center;
+  padding: 0%;
 }
+
 a {
-    color: black;
-    margin: 2vmin;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+
 }
