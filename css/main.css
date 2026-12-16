@@ -131,8 +131,8 @@ a li,
 .btn,
 .colorify {
   font-family: 'Courier New', monospace;
-  color: rgb(186, 255, 10);
-  background-color: #000000;
+
+  /* background-color: #000000; */
   font-weight: bold;
   text-align: center;
   padding: 1vmin 2vmin;

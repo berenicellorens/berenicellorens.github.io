@@ -49,9 +49,9 @@ article {
 
 .mispalabras {
     font-family: 'Courier New', monospace;
-    color: rgb(112, 26, 240);
+    color: rgb(0, 0, 0);
     font-size: 1em;
-    outline: 5px solid rgb(0, 0, 0);
+    outline: 1px solid rgb(0, 0, 0);
     line-height: 1em;
     margin: 30px 0;
     padding: 9px; 
@@ -63,22 +63,21 @@ article {
 
    }
 
-  a   {
-    background-color: #ffffff;
-    text-align: center;
-   
+
+
+.back,
+a li,
+.btn,
+.colorify {
+  font-family: 'Courier New', monospace;
+  font-size: 1.1em;
+  font-weight: bold;
+  text-align: center;
+  background-color: #ffffff;
+  color: black;
+  
 }
 
-.back, li, .btn, .colorify {
-    font-family: 'Courier New', monospace;
-    font-size: 1.1em;
-    font-weight: bold;
-    text-align: center;
-    color: rgb(186, 255, 10);
-    background-color: #000000;  
-    padding: 0%;
-
-}
 
 
 

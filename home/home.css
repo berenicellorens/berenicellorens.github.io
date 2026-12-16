@@ -69,7 +69,7 @@ opacity: 30%;
 }
 
 small {
-  color: rgb(186, 255, 10);
+  color: rgb(252, 252, 252);
   position: absolute;
   bottom: 4vmin;
   right: 1.75vmin;
@@ -78,8 +78,8 @@ small {
 a li,
 .btn,
 .colorify {
-  color: rgb(186, 255, 10);
-  background: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  /* background: rgb(0, 0, 0); */
   font-weight: bold;
   text-align: center;
   font-size: 1.2em;

@@ -83,8 +83,8 @@ body {
  li, .btn, .colorify {
     font-size: 1.1em;
     font-family: 'Courier New', monospace;
-    color: rgb(186, 255, 10);
-    background-color: #000000;
+    color: rgb(0, 0, 0);
+    /* background-color: #000000; */
     font-weight: bold;
     text-align: center;
     padding: 0%;
